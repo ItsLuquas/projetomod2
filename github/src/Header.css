@@ -1,0 +1,94 @@
+
+/* Cabeçalho */
+.topo {
+  width: 95%;
+  max-width: 1400px;
+  margin: 20px auto;
+  padding: 18px 30px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 16px;
+}
+
+/* Logo */
+.logo-header {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Navegação */
+.topo nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.topo nav a {
+  color: #8b949e;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.topo nav a:hover {
+  color: #7928ca;
+}
+
+.topo nav .nav-ativo {
+  color: #00d2ff;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .topo {
+    flex-direction: column;
+    padding: 25px 20px;
+  }
+
+  .logo-header {
+    max-width: 220px;
+  }
+
+  .topo nav {
+    gap: 18px;
+  }
+}
+
+/* Celular */
+@media (max-width: 550px) {
+  .topo {
+    width: 100%;
+    margin: 0 auto 20px;
+    border-radius: 0;
+  }
+
+  .topo nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .topo nav a {
+    font-size: 15px;
+  }
+}
+
+button.nav-link {
+  background: transparent;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}

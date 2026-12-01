@@ -1,0 +1,7 @@
+[
+  {
+    "usuario": "admin",
+    "senha_hash": "scrypt:32768:8:1$mzStHVhAzNZLrEGN$f0f3bafe6ac10c5f7ce387e079f0e949a2e3ddef1fe79fc29fff62916119774c02eb31ccc6aef2ca7a44c096d153afced3ddfa8be4d9e9e95904788a0f6ff528",
+    "pode_cadastrar": true
+  }
+]

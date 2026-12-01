@@ -1,0 +1,152 @@
+ .cadastro-produto-page {
+  flex: 1;
+  width: 100%;
+  padding: 30px 20px 60px;
+}
+
+.cadastro-produto-card {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 32px;
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 14px;
+}
+
+.cadastro-produto-tag {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #00d2ff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.cadastro-produto-card h1 {
+  margin-bottom: 10px;
+  color: #f0f6fc;
+  font-size: 28px;
+}
+
+.cadastro-produto-intro {
+  margin-bottom: 25px;
+  color: #8b949e;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.cadastro-produto-form {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.cadastro-produto-form label {
+  margin-top: 7px;
+  color: #c9d1d9;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cadastro-produto-form input,
+.cadastro-produto-form select,
+.cadastro-produto-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  color: #f0f6fc;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 7px;
+  font: inherit;
+  font-size: 14px;
+}
+
+.cadastro-produto-form input:focus,
+.cadastro-produto-form select:focus,
+.cadastro-produto-form textarea:focus {
+  outline: none;
+  border-color: #00d2ff;
+}
+
+.cadastro-produto-form textarea {
+  resize: vertical;
+}
+
+.cadastro-produto-form input[type="file"] {
+  padding: 9px;
+}
+
+.cadastro-produto-form button {
+  margin-top: 14px;
+  padding: 13px 18px;
+  color: #061018;
+  background: #00d2ff;
+  border: 0;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.cadastro-produto-form button:hover {
+  background: #52dfff;
+}
+
+.cadastro-produto-form button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.arquivo-selecionado {
+  color: #8b949e;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.cadastro-feedback {
+  margin-top: 18px;
+  padding: 12px 14px;
+  border-radius: 7px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.feedback-sucesso {
+  color: #8be0b2;
+  background: #123326;
+  border: 1px solid #245b40;
+}
+
+.feedback-erro {
+  color: #ffb4b4;
+  background: #3b2024;
+  border: 1px solid #66343b;
+}
+
+.cadastro-login-link {
+  display: inline-block;
+  margin-top: 18px;
+  color: #8b949e;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.cadastro-login-link:hover {
+  color: #00d2ff;
+}
+
+@media (max-width: 600px) {
+  .cadastro-produto-page {
+    padding: 20px 12px 40px;
+  }
+
+  .cadastro-produto-card {
+    padding: 22px 18px;
+  }
+
+  .cadastro-produto-card h1 {
+    font-size: 24px;
+  }
+}
